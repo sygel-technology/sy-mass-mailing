@@ -7,7 +7,7 @@
         <field name="model">mailing.contact</field>
         <field name="inherit_id" ref="mass_mailing.mailing_contact_view_form" />
         <field name="arch" type="xml">
-            <xpath expr="//div[@name='email_details']" position="before">
+            <xpath expr="//label[@for='email']" position="before">
                 <field name="partner_id" />
                 <field name="partner_ref" readonly="1" />
             </xpath>
